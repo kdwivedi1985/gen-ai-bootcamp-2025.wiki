@@ -29,7 +29,7 @@ We add the probabilities from the top until the sum reaches 0.9:
 So, Top-p = 0.9 includes these 7 words:
 "the", "a", "an", "this", "that", "his", "her"
 
-Then it randomly chooses from these.
+Then it randomly chooses from these. [Selects the smallest set of tokens whose combined probability ]
 
 
 
