@@ -46,3 +46,19 @@ all_splited_docs = text_splitter.split_documents(document_list)
 
 # Store the document chunks into a vector store with a specific embedding model
 my_faiss_vectorstore = FAISS.from_documents(all_splited_docs, HuggingFaceEmbeddings(model_name="sentence-transformers/all-mpnet-base-v2"))
+
+
+Features of LangChain Framework-
+Prompt Templates-
+Tools Integration-
+Retrieval-Augmented Generation (RAG)-
+Helps retrieve relevant documents from a knowledge base (e.g., vector database) and inject them into the prompt.
+Document Loaders- Load and parse documents from various formats and sources.
+
+Text Splitters- Split large texts into manageable chunks for indexing and processing.
+
+Embedding Models- Convert text into vector representations using embedding models (e.g., OpenAI, HuggingFace).
+
+
+
+
