@@ -1,8 +1,8 @@
-op-k with k = 5:
+top-k with k = 5:
 
 Now it includes: "the", "a", "an", "this", "that"
 
-The model picks randomly from those 5.
+The model picks randomly from those 5. (limits the token selection to top k tokens).
 
 
 
@@ -37,4 +37,4 @@ Then it randomly chooses from these.
 
 Temperature is for creativity
 
-and tokens define noumbe of tokens
+and tokens define number of tokens
